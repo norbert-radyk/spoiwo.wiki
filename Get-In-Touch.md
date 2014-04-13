@@ -7,3 +7,7 @@ If you want to brainstorm a potential new feature, then the Snowplow Google Grou
 ### Email
 
 If you want to contact us directly, e-mail is the easiest way. Please reach to us via: **spoiwo@norbitltd.com**
+
+### Phone
+
+In the urgent cases you can contact NorbIT LTD during London working hours on +447473777787
