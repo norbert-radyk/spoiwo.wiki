@@ -8,4 +8,4 @@ If you want to contact us directly, e-mail is the easiest way. Please reach to u
 
 ### Phone
 
-In the urgent cases you can contact NorbIT LTD during London working hours on our UK number: **+447473777787**.
+In the urgent cases you can contact NorbIT LTD during London working hours on our UK number: **+44 7473-777-787**.
