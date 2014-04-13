@@ -1,4 +1,4 @@
-Welcome to **S**cala **POI** **W**rapping **O**bjects wiki - the open source wrapper for spreadsheet generation in Scala!
+Welcome to **Scala POI Wrapping Objects** wiki - the open source wrapper for spreadsheet generation in Scala!
 
 This document is intended to give an overview of the offered functionality and what problems SPOIWO library is intended to solve.
 
