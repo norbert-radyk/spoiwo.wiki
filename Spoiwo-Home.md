@@ -2,7 +2,7 @@ Welcome to **Scala POI Wrapping Objects** wiki - the open source wrapper for spr
 
 This document is intended to give an overview of the offered functionality and what problems SPOIWO library is intended to solve.
 
-# Questions or need help
+### Questions or need help
 
 Please check out our [get in touch](GetInTouch) page for a different ways of contacting spoiwo team.
 
