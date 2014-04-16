@@ -5,6 +5,7 @@ This document is intended for new users to give an overview of the offered funct
 ### Quick links
 
 | About Spoiwo | Project & Community | Setup Guide | Technical Documentation |
+|----------------------------|---------------------------------|-------------------------------|---------------------------|
 
 ### Questions or need help?
 
