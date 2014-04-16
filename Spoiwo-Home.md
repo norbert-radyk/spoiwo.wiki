@@ -4,9 +4,9 @@ This document is intended for new users to give an overview of the offered funct
 
 ### Quick links
 
-| About Spoiwo | Project & Community | Quick Start Guide | Technical Documentation |
+| [[About Spoiwo|Spoiow-overview]] | Project & Community | Quick Start Guide | Technical Documentation |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
-| Introduces the reasons behind creating Spoiwo and presents overview of the core functionality | About the open-source project, our community and how to contribute | A step-by-step guide to setting up Spoiwo and creating first few simple spreadsheets | Detailed technical documentation on SPOIWO intended for advanced users and project contributors |
+| Introduces the reasons behind creating Spoiwo and presents overview of the core functionality | About the open-source project, our community and how to contribute | A step-by-step guide to setting up Spoiwo and creating first few simple spreadsheets | Detailed technical documentation on Spoiwo intended for advanced users and project contributors |
 
 ### Questions or need help?
 
