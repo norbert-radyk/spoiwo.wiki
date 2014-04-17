@@ -37,3 +37,6 @@ The initial reason for decoupling natures from model is to give users flexibilit
 Each nature should allow use to implement the conversion to the expected element object (i.e. `String` for csv, `XSSFWorkbook` for xlsx, `scala.xml.Node` for html) in the form of `convertAs{format}` method as well as the ability to store the content in the expected file format `saveAs{format}` for both a single `Sheet` and a whole `Workbook`. In both cases the `implicit` class should be provided to allow users for dynamic import of the offered conversions. Please see [[here|https://github.com/norbert-radyk/spoiwo/blob/master/src/main/scala/com/norbitltd/spoiwo/natures/csv/Model2CsvConversions.scala]] for the example of nature implementation
 
 *Please note: Although at the moment Spoiwo is strongly related to POI (as it's main functional offering) and therefore shipped with the POI conversion dependency in as single jar, we can foresee that in the future core model is going to be separated from its natures (and provided in the separate jars) which will allow for much more flexibility.*
+
+### 3. Model conversions coverage matrix
+
