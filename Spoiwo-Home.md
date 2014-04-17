@@ -4,7 +4,7 @@ This document is intended for new users to give an overview of the offered funct
 
 ### Download
 
-Spoiwo is available in [[The Central Repository|https://search.maven.org/#search%7Cga%7C1%7Cspoiwo]]. The current latest production version is: **1.0.3**
+Spoiwo is available in [[The Central Repository|https://search.maven.org/#search%7Cga%7C1%7Cspoiwo]]. The current latest production version is: **spoiwo/1.0.3**
 
 ### Quick links
 
