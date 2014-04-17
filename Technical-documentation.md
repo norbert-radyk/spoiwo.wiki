@@ -5,8 +5,24 @@ In Spoiwo **model** is a format/type agnostic representation of the workbook (mu
 | Name | Type | Description | 
 |------|------|-------------|
 | `Cell` | case class | Represents the spreadsheet cell | 
-| `CellBorders` | 
-
+| `CellBorders` | case class | 
+| `CellDataFormat` | case class | 
+| `CellStyle` | case class | 
+| `Color` | case class | 
+| `Column` | case class | 
+| `Font` | case class | 
+| `Footer` | case class | 
+| `Header` | case class | 
+| `Height` | case class | 
+| `Margins` | case class |  
+| `PaneAction` | case class | 
+| `PrintSetup` | case class | 
+| `Range` | case class | 
+| `Row` | case class | 
+| `Sheet` | case class | 
+| `SheetProperties` | case class | 
+| `Width` | case class | 
+| `Workbook` | case class | 
 
 ### 2. Natures
 
