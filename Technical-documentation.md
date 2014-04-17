@@ -1,6 +1,10 @@
 ### 1. Model
 
-In Spoiwo **model** is a format/type agnostic representation of the workbook (multiple spreadsheets), which is defined as 
+In Spoiwo **model** is a format/type agnostic representation of the workbook (multiple spreadsheets), which is defined as number of scala classes (primarily case classes) and enums. The table below provides the overview of the available model classes and enums: 
+
+| Name | Type | Description | 
+|------|------|-------------|
+| Cell | case class | Represents | 
 
 
 ### 2. Natures
