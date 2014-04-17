@@ -41,3 +41,4 @@ Each nature should allow use to implement the conversion to the expected element
 ### 3. Model conversions coverage matrix
 
 | Class name | Attribute name | Model -> XLSX | Model -> CSV |
+|------|------|-------------|----------|
