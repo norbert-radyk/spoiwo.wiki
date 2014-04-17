@@ -4,7 +4,8 @@ In Spoiwo **model** is a format/type agnostic representation of the workbook (mu
 
 | Name | Type | Description | 
 |------|------|-------------|
-| Cell | case class | Represents | 
+| Cell | case class | Represents the spreadsheet cell | 
+| CellBorders | 
 
 
 ### 2. Natures
