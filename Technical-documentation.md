@@ -10,6 +10,8 @@ At the moment SPOIWO supports the following natures unidirectionally:
 * XLSX (for model -> xlsx conversion)
 * CSV (for model -> csv conversion)
 
-The initial reason for decoupling natures from model is to give users flexibility to choose which conversions they want to apply for the particular spreadsheet model.
+The initial reason for decoupling natures from model is to give users flexibility to choose which conversions they want to apply for the particular spreadsheet model. 
+
+Each nature should allow use to implement the conversion to the expected element object (i.e. `String` for csv, `XSSFWorkbook` for xlsx, `scala.xml.Node` for html) in the form of `convertTo{format}` method as well as the ability to store the content in the expected file format format `saveAs{format}`.
 
 *Please note: Although at the moment Spoiwo is strongly related to POI (as it's main functional offering) and therefore shipped with the POI conversion dependency in as single jar, we can foresee that in the future core model is going to be separated from its natures (and provided in the separate jars) which will allow for much more flexibility.*
