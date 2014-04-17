@@ -12,4 +12,4 @@ At the moment SPOIWO supports the following natures unidirectionally:
 
 The initial reason for decoupling natures from model is to give users flexibility to choose which conversions they want to apply for the particular spreadsheet model.
 
-*Please note:* Although at the moment Spoiwo is strongly related to POI (as it's main functional offering) and therefore shipped with the POI conversion dependency in as single jar, we can foresee that in the future core model might be separated from conversions (and provided in the separate jars) which will allow for much more flexibility.
+*Please note: Although at the moment Spoiwo is strongly related to POI (as it's main functional offering) and therefore shipped with the POI conversion dependency in as single jar, we can foresee that in the future core model might be separated from conversions (and provided in the separate jars) which will allow for much more flexibility.*
