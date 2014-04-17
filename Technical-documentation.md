@@ -1,5 +1,6 @@
 ### 1. Model
 
+In Spoiwo **model** is a format/type agnostic representation of the workbook (multiple spreadsheets), which is defined as 
 
 
 ### 2. Natures
