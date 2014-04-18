@@ -4,8 +4,8 @@ Please ensure that you've added spoiwo dependency to you project, which can be c
 
 ### Hello World example
 
-`import com.norbitltd.spoiwo.model.{Row, Sheet}
-import com.norbitltd.spoiwo.natures.xlsx.Model2XlsxConversions._
+    import com.norbitltd.spoiwo.model.{Row, Sheet}
+    import com.norbitltd.spoiwo.natures.xlsx.Model2XlsxConversions._
 
 object HelloWorld {
 
@@ -16,7 +16,7 @@ object HelloWorld {
 
     helloWorldSheet.saveAsXlsx("C:\\Reports\\hello_world.xlsx")
   }
-}`
+}
 
 This example shows how to generate the simplest imaginable workbook, with one sheet having a single row, which has the 'Hello World!' value in the first column. 
 
