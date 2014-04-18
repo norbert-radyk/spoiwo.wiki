@@ -4,18 +4,18 @@ Please ensure that you've added spoiwo dependency to you project, which can be c
 
 ### Hello World example
 
-    import com.norbitltd.spoiwo.model.{Row, Sheet}
-    import com.norbitltd.spoiwo.natures.xlsx.Model2XlsxConversions._
-
-    object HelloWorld {
-    
-      def main(args: Array[String]) {
-        val helloWorldSheet = Sheet(name = "Hello Sheet",
-          row = Row().withCellValues("Hello World!")
-        )
-        helloWorldSheet.saveAsXlsx("C:\\Reports\\hello_world.xlsx")
-      }
-    }
+    01: import com.norbitltd.spoiwo.model.{Row, Sheet}
+    02: import com.norbitltd.spoiwo.natures.xlsx.Model2XlsxConversions._
+    03: 
+    04: object HelloWorld {
+    05: 
+    06: def main(args: Array[String]) {
+    07:    val helloWorldSheet = Sheet(name = "Hello Sheet",
+    08:      row = Row().withCellValues("Hello World!")
+    09:    )
+    10:    helloWorldSheet.saveAsXlsx("C:\\Reports\\hello_world.xlsx")
+    11:  }
+    12: }
 
 This example shows how to generate the simplest imaginable workbook, with one sheet having a single row, which has the 'Hello World!' value in the first column. 
 
