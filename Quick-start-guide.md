@@ -25,9 +25,32 @@ This code below generates the simplest imaginable workbook, with one sheet havin
 
 * Once the conversions have been imported successfully your model objects will be enriched with the conversion methods, so you can now execute `saveAsXlsx` method on your sheet (line 10).
 
+The complete code example can be found here
+
 ### More complex example
 
 The HelloWorld example represents the general approach to the reports generation via Spoiwo, which can be summarized in 3 simple steps: 
-* Define workbook/spreadsheet using **Spoiwo** model
+* Define spreadsheet using **Spoiwo** model
 * Import the required format conversions
-* Execute the conversion (and optionally save result to the file)
+* Execute the conversion
+
+Lets see how this approach is going to, when we're trying to define a slightly more complex example, where we define a spreadsheet representing the list of some famous physicists.
+
+First lets define the Spoiwo model:
+
+    val headerStyle =
+      CellStyle(fillPattern = CellFill.Solid, fillForegroundColor = Color.AquaMarine, fillBackgroundColor = Color.AquaMarine, font = Font(bold = true))
+
+    val gettingStartedSheet = Sheet(name = "Some serious stuff")
+      .withRows(
+        Row(style = headerStyle).withCellValues("NAME", "BIRTH DATE", "DIED AGED", "FEMALE"),
+        Row().withCellValues("Marie Curie", new LocalDate(1867, 11, 7), 66, true),
+        Row().withCellValues("Albert Einstein", new LocalDate(1879, 3, 14), 76, false),
+        Row().withCellValues("Erwin Shrodinger", new LocalDate(1887, 8, 12), 73, false)
+      )
+      .withColumns(
+        Column(index = 0, style = CellStyle(font = Font(bold = true)), autoSized = true)
+      )
+
+
+###
