@@ -54,7 +54,13 @@ First lets define the Spoiwo model:
 
 In this definition you can see a few unfamillar bits and pieces. Firstly we define a `headerStyle` which is the style of the cells we will use for our header row - this style will not only make our font bold, but also will provide an aquamarine background color. 
 
-Next we're moving to defining the sheet itself. You can see that the first row in the sheet is defined with the `style = headerStyle` - this is the way you define model object properties in Spoiwo. While some model objects can have multiple properties all of them are optional, so you always choose only the ones you want to define (i.e. in the next rows we don't define the style and leave the default formatting). 
+Next we're moving to defining the sheet itself. You can see that the first row in the sheet is defined with the `style = headerStyle` - this is the way you define model object properties in Spoiwo. While some model objects can have multiple properties all of them are optional, so you always choose only the ones you want to define (i.e. in the next rows we don't define the style and leave the default formatting). In addition to the rows we also define that first column should be bold and auto-sized to the content width. 
+
+Once the model is defined what's left is only to import required conversion and call the conversion as below: 
+
+    import com.norbitltd.spoiwo.natures.xlsx.Model2XlsxConversions._
+
+    gettingStartedSheet.saveAsXlsx("C:\\Reports\\getting_started.xlsx")
 
 The full example can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/com/norbitltd/spoiwo/examples/gettingstarted/GettingStartedExample.scala]]
 
