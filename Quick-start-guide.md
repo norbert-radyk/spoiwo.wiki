@@ -25,9 +25,9 @@ This code below generates the simplest imaginable workbook, with one sheet havin
 
 * Once the conversions have been imported successfully your model objects will be enriched with the conversion methods, so you can now execute `saveAsXlsx` method on your sheet (line 10).
 
-The complete code example can be found here
+The complete code example can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/com/norbitltd/spoiwo/examples/gettingstarted/HelloWorld.scala]]
 
-### More complex example
+### Complex example
 
 The HelloWorld example represents the general approach to the reports generation via Spoiwo, which can be summarized in 3 simple steps: 
 * Define spreadsheet using **Spoiwo** model
@@ -56,4 +56,7 @@ In this definition you can see a few unfamillar bits and pieces. Firstly we defi
 
 Next we're moving to defining the sheet itself. You can see that the first row in the sheet is defined with the `style = headerStyle` - this is the way you define model object properties in Spoiwo. While some model objects can have multiple properties all of them are optional, so you always choose only the ones you want to define (i.e. in the next rows we don't define the style and leave the default formatting). 
 
-###
+The full example can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/com/norbitltd/spoiwo/examples/gettingstarted/GettingStartedExample.scala]]
+
+### More examples
+
