@@ -39,7 +39,7 @@ Lets see how this approach is going to, when we're trying to define a slightly m
 First lets define the Spoiwo model:
 
     val headerStyle =
-      CellStyle(fillPattern = CellFill.Solid, fillForegroundColor = Color.AquaMarine, fillBackgroundColor = Color.AquaMarine, font = Font(bold = true))
+      CellStyle(fillPattern = CellFill.Solid, fillForegroundColor = Color.AquaMarine, font = Font(bold = true))
 
     val gettingStartedSheet = Sheet(name = "Some serious stuff")
       .withRows(
@@ -52,5 +52,8 @@ First lets define the Spoiwo model:
         Column(index = 0, style = CellStyle(font = Font(bold = true)), autoSized = true)
       )
 
+In this definition you can see a few unfamillar bits and pieces. Firstly we define a `headerStyle` which is the style of the cells we will use for our header row - this style will not only make our font bold, but also will provide an aquamarine background color. 
+
+Next we're moving to defining the sheet itself. You can see that the first row in the sheet is defined with the `style = headerStyle` - this is the way you define model object properties in Spoiwo. While some model objects can have multiple properties all of them are optional, so you always choose only the ones you want to define (i.e. in the next rows we don't define the style and leave the default formatting). 
 
 ###
