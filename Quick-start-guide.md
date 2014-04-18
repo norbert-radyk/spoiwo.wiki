@@ -60,4 +60,4 @@ The full example can be found [[here|https://github.com/norbert-radyk/spoiwo/blo
 
 ### More examples
 
-Should you have apetite for even more examples then I recommend you to go through the [[POI Busy Developers' Guide|http://poi.apache.org/spreadsheet/quick-guide.html]] which we've converted to Spoiwo style **[[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/com/norbitltd/spoiwo/examples/quickguide/SpoiwoExamples.scala]]** (matching Java functions can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/com/norbitltd/spoiwo/examples/quickguide/JavaPoiExamples.java]])
+Should you crave for even more examples, I recommend you to go through the [[POI Busy Developers' Guide|http://poi.apache.org/spreadsheet/quick-guide.html]] which we've converted to Spoiwo style **[[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/com/norbitltd/spoiwo/examples/quickguide/SpoiwoExamples.scala]]** (matching Java functions can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/com/norbitltd/spoiwo/examples/quickguide/JavaPoiExamples.java]])
