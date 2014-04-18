@@ -4,6 +4,8 @@ Please ensure that you've added spoiwo dependency to you project, which can be c
 
 ### Hello World example
 
+This code below generates the simplest imaginable workbook, with one sheet having a single row, which has the 'Hello World!' value in the first column. 
+
     01: import com.norbitltd.spoiwo.model.{Row, Sheet}
     02: import com.norbitltd.spoiwo.natures.xlsx.Model2XlsxConversions._
     03: 
@@ -17,6 +19,5 @@ Please ensure that you've added spoiwo dependency to you project, which can be c
     11:  }
     12: }
 
-This example shows how to generate the simplest imaginable workbook, with one sheet having a single row, which has the 'Hello World!' value in the first column. 
+In order to generate the workbook, you need to create a model representing the workbook (lines 07-09). Once this is done, you need to decide to which format you'd like to convert the model and import the relevant conversions (line 02). Once the conversions have been imported successfully your model objects will be enriched with the conversion methods, so you can now execute `saveAsXlsx` method on your sheet (line 10).
 
-In 
