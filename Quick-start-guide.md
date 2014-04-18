@@ -20,6 +20,14 @@ This code below generates the simplest imaginable workbook, with one sheet havin
     12: }
 
 * In order to generate the workbook, you need to create a model representing the workbook (lines 07-09). 
+
 * Once this is done, you need to decide to which format you'd like to convert the model and import the relevant conversions (line 02). 
+
 * Once the conversions have been imported successfully your model objects will be enriched with the conversion methods, so you can now execute `saveAsXlsx` method on your sheet (line 10).
 
+### More complex example
+
+The HelloWorld example represents the general approach to the reports generation via Spoiwo, which can be summarized in 3 simple steps: 
+1. Define workbook/spreadsheet using **Spoiwo** model
+1. Import the required format conversions
+1. Execute the conversion (and optionally save result to the file)
