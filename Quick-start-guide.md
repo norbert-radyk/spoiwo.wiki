@@ -28,6 +28,6 @@ This code below generates the simplest imaginable workbook, with one sheet havin
 ### More complex example
 
 The HelloWorld example represents the general approach to the reports generation via Spoiwo, which can be summarized in 3 simple steps: 
-1. Define workbook/spreadsheet using **Spoiwo** model
-1. Import the required format conversions
-1. Execute the conversion (and optionally save result to the file)
+* Define workbook/spreadsheet using **Spoiwo** model
+* Import the required format conversions
+* Execute the conversion (and optionally save result to the file)
