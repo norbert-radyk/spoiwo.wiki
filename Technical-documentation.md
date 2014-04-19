@@ -4,25 +4,25 @@ In Spoiwo **model** is a format/type agnostic representation of the workbook (mu
 
 | Name | Type | Description | 
 |------|------|-------------|
-| `Cell` | case class | Represents the spreadsheet cell | 
-| `CellBorders` | case class | 
-| `CellDataFormat` | case class | 
-| `CellStyle` | case class | 
-| `Color` | case class | 
-| `Column` | case class | 
-| `Font` | case class | 
-| `Footer` | case class | 
-| `Header` | case class | 
-| `Height` | case class | 
-| `Margins` | case class |  
-| `PaneAction` | case class | 
-| `PrintSetup` | case class | 
-| `Range` | case class | 
-| `Row` | case class | 
-| `Sheet` | case class | 
-| `SheetProperties` | case class | 
-| `Width` | case class | 
-| `Workbook` | case class | 
+| `Cell` | case class | TODO | 
+| `CellBorders` | case class | TODO | 
+| `CellDataFormat` | case class | TODO | 
+| `CellStyle` | case class | TODO | 
+| `Color` | case class | TODO | 
+| `Column` | case class | TODO | 
+| `Font` | case class | TODO | 
+| `Footer` | case class | TODO | 
+| `Header` | case class | TODO | 
+| `Height` | case class | TODO | 
+| `Margins` | case class | TODO | 
+| `PaneAction` | case class | TODO | 
+| `PrintSetup` | case class | TODO | 
+| `Range` | case class | TODO | 
+| `Row` | case class | TODO | 
+| `Sheet` | case class | TODO | 
+| `SheetProperties` | case class | TODO | 
+| `Width` | case class | TODO | 
+| `Workbook` | case class | TODO | 
 
 ### 2. Natures
 
@@ -42,3 +42,4 @@ Each nature should allow use to implement the conversion to the expected element
 
 | Class name | Attribute name | Model -> XLSX | Model -> CSV |
 |------|------|-------------|----------|
+| NOT | YET | IMPLEMENTED | ! |
