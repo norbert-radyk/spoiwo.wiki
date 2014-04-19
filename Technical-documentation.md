@@ -42,4 +42,4 @@ Each nature should allow use to implement the conversion to the expected element
 
 | Class name | Attribute name | Model -> XLSX | Model -> CSV |
 |------|------|-------------|----------|
-| NOT | YET | IMPLEMENTED | ! |
+| SOON | TO | BE | HERE |
