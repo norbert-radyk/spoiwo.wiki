@@ -20,4 +20,8 @@ In Spoiwo the model represents a set of independent objects, which are bound tog
 
 * **Order dependent execution** - in Apache POI some of a spreadsheet looks can depend upon the order in which some functions are executed (i.e. first setting up the data and adjusting column with will have a completely different result than first adjusting with on the empty column and then setting up the data). This creates yet another challenge in Apache POI, which developers need to worry about.
 
-In Spoiwo the model represents the final state of the spreadsheet you're looking to achieve and the same 2 spreadsheets models will be **always** converted to the same result. Our conversions implemented internally ensure that spreadsheets are converted correctly and always generate expected results. 
+In Spoiwo the model represents the final state of the spreadsheet you're looking to achieve and the same 2 spreadsheets models will be **always** converted to the same result. Our conversions implemented internally ensure that spreadsheets are converted correctly and always generate expected results (i.e. if you marked column to be autosized it will be always adjusted to the full set of data in the column). 
+
+* **Duplicate objects** - in Apache POI all model objects are created on user request even if they're a duplicate of the already existing objects (this is the consequence of the mutable state, as we can't prevent the user from changing a particular object at later stage). For some expensive resources (i.e. `CellStyle` or `Font`) this requires user to efficiently manage and reuse resources in his program or might lead to the memory issues. 
+
+In Spoiwo we handle this problem behind the scenes, when user tries to create a duplicate of an existing object, then the already existing object is used instead. Should the user need to modify it at later stage then the modified copy will be added to cache (if it doesn't already exist).
