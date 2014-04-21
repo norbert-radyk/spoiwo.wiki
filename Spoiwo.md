@@ -8,8 +8,16 @@ The library tries to address the issues Scala developers face when using spreads
 
 * **Mutability** - in Apache POI the spreadsheet model is implemented as a collection of the Java POJO beans, each of them being a highly mutable entity with multiple *getters* and *setters*. This provides the ability to change the internal state of the objects after their construction which shouldn't be required for the reports generation and has multiple serious implication (including greater complexity and lack of threat safety). 
 
-In Spoiwo we introduce a completely immutable spreadsheet model which benefits from all the positive aspect of immutability.
+In Spoiwo we introduce a new, completely immutable spreadsheet model which benefits from all the positive aspect of immutability.
 
 * **Enforced indexes** - in Apache POI whenever you create a row or cell you are required to explicitly pass its index. This approach not only requires you to keep track of the currently used indexes, but also introduces the risk of accidentally overriding a row/cell (especially should you require some modification to spreadsheet at later stage). 
 
 In Spoiwo we believe that in majority of cases indexes can be left out and should you require to leave a blank row or column then it makes sense to specify it explicitly rather than fiddle with indexes. 
+
+* **Structural coupling** - in Apache POI a child object can be only created from its parent object. This way you can only create a cell from the existing row, a row from the existing sheet and a sheet (or a cell style) from the existing workbook. Such approach makes the system design and structuring your code more difficult.
+
+In Spoiwo the model represents a set of independent objects, which are bound together during composition. You can have a class responsible generating a single sheet and another one for generating a list of predefined styles without worrying about passing the workbook to them. This way you can be much more flexible in structuring your code.
+
+* **Order dependent execution** - in Apache POI some of a spreadsheet looks can depend upon the order in which some functions are executed (i.e. first setting up the data and adjusting column with will have a completely different result than first adjusting with on the empty column and then setting up the data). This creates yet another challenge in Apache POI, which developers need to worry about.
+
+In Spoiwo the model represents the final state of the spreadsheet you're looking to achieve and the same 2 spreadsheets models will be **always** converted to the same result. Our conversions implemented internally ensure that spreadsheets are converted correctly and always generate expected results. 
