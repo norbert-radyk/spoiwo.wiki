@@ -39,4 +39,4 @@ We imagine a world where after defining a single defined model you can:
 
 ### Summary 
 
-In this short overview I believe, we've managed to show why Spoiwo should be considered an alternative to using a plain Apache POI by Scala users. Immutability and avoiding the boilerplate code are at the core of Spoiwo design and we genuinely believe they will lead to a better and more rewarding code. Therefore please don't hesitate and get started with Spoiwo now.
+In this short overview I believe, we've managed to show why Spoiwo should be considered an alternative to using a plain Apache POI by Scala users. Immutability and avoiding the boilerplate code are at the core of Spoiwo design and we genuinely believe they will lead to a better and more rewarding code. Therefore please don't hesitate and [[get started with Spoiwo|https://github.com/norbert-radyk/spoiwo/wiki/Quick-start-guide]] now.
