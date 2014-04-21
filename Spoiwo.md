@@ -25,3 +25,18 @@ In Spoiwo the model represents the final state of the spreadsheet you're looking
 * **Duplicate objects** - in Apache POI all model objects are created on user request even if they're a duplicate of the already existing objects (this is the consequence of the mutable state, as we can't prevent the user from changing a particular object at later stage). For some expensive resources (i.e. `CellStyle` or `Font`) this requires user to efficiently manage and reuse resources in his program or might lead to the memory issues. 
 
 In Spoiwo we handle this problem behind the scenes, when user tries to create a duplicate of an existing object, then the already existing object is used instead. Should the user need to modify it at later stage then the modified copy will be added to cache (if it doesn't already exist).
+
+### What's more 
+
+However Spoiwo it's more than just a wrapper over Apache POI. Our goal is to be a one-stop-shop for all spreadsheet operations required by Scala users and to do that we realize we need to support a number of different conversions. 
+
+At the moment Apache POI supports XLSX and CSV spreadsheet generation and HTML is planned to be added to the set very soon. In the future we plan to extend the library with additional spreadsheet formats (i.e. Open Office format) and with ability to create a model from the existing data.
+
+We imagine a world where after defining a single defined model you can:
+* Generate Excel and Open Office documents for the required users
+* Generate a CSV file requied by some old EOD process (written in COBOL :)
+* Generate an HTML email content with the summary available on the 1st sheet of your workbook.
+
+### Summary 
+
+In this short overview I believe, we've managed to show why Spoiwo should be considered an alternative to using a plain Apache POI by Scala users. Immutability and avoiding the boilerplate code are at the core of Spoiwo design and we genuinely believe they will lead to a better and more rewarding code. Therefore please don't hesitate and get started with Spoiwo now.
