@@ -37,7 +37,7 @@ We imagine a world where after defining a single defined model you can:
 * Generate a CSV file requied by some old EOD process (written in COBOL :)
 * Generate an HTML email content with the summary available on the 1st sheet of your workbook.
 
-Sounds promising doesn't it? :)
+Sounds promising, doesn't it?
 
 ### Summary 
 
