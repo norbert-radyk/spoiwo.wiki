@@ -37,6 +37,8 @@ We imagine a world where after defining a single defined model you can:
 * Generate a CSV file requied by some old EOD process (written in COBOL :)
 * Generate an HTML email content with the summary available on the 1st sheet of your workbook.
 
+Sounds promising doesn't it? :)
+
 ### Summary 
 
 In this short overview I believe, we've managed to show why Spoiwo should be considered an alternative to using a plain Apache POI by Scala users. Immutability and avoiding the boilerplate code are at the core of Spoiwo design and we genuinely believe they will lead to a better and more rewarding code. Therefore please don't hesitate and [[get started with Spoiwo|https://github.com/norbert-radyk/spoiwo/wiki/Quick-start-guide]] now.
