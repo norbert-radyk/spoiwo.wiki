@@ -4,7 +4,7 @@ In Spoiwo **model** is a format/type agnostic representation of the workbook (mu
 
 | Name | Type | Description | 
 |------|------|-------------|
-| `Cell` | case class | TODO | 
+| `Cell` | case class | Represents spreadsheet cell with it's own value, style and properties. Similar to `org.apache.poi.ss.usermodel.Cell` though to represent cell of a particular type we use sealed case classes instead of type parameter. | 
 | `CellBorders` | case class | TODO | 
 | `CellDataFormat` | case class | TODO | 
 | `CellStyle` | case class | TODO | 
@@ -20,7 +20,7 @@ In Spoiwo **model** is a format/type agnostic representation of the workbook (mu
 | `Range` | case class | TODO | 
 | `Row` | case class | TODO | 
 | `Sheet` | case class | TODO | 
-| `SheetProperties` | case class | TODO | 
+| `SheetProperties` | case class | Represents a set of sheet-related properties and flags (this class have been implemented primarily as a workaround over the constraint of case classes allowed only 22-attributes. In Apache POI related properties can be found in the `org.apache.poi.ss.usermodel.Sheet` | 
 | `Width` | case class | TODO | 
 | `Workbook` | case class | TODO | 
 
