@@ -14,5 +14,5 @@ Spoiwo is available in [[The Central Repository|https://search.maven.org/#search
 
 ### Questions or need help?
 
-Please check out our [get in touch](GetInTouch) page for a different ways of contacting spoiwo team.
+Please check out our [get in touch](Get-In-Touch) page for a different ways of contacting spoiwo team.
 
