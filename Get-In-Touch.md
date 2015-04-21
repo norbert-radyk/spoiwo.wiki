@@ -4,7 +4,7 @@ If you spot a bug, then please raise an issue in the main GitHub project [here](
 
 ### Stack Overflow
 
-If you have a question about Spoiwo or need support, then Stack Overflow is the easiest way: http://stackoverflow.com/questions/tagged/spoiwo. Please make sure you add the **spoiwo**, as we actively monitor all the questions with this tag.
+If you have a question about Spoiwo or need support, then Stack Overflow is the easiest way: http://stackoverflow.com/questions/tagged/spoiwo. Please make sure you add the **spoiwo** tag, as we actively monitor all the questions with this tag.
 
 ### Email
 
