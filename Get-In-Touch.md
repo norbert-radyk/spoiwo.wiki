@@ -8,4 +8,4 @@ If you have a question about Spoiwo or need support, then Stack Overflow is the 
 
 ### Email
 
-If you want to contact us directly, e-mail is the easiest way. Please reach to us via: **norbert.radyk@norbitltd.com**
+If you want to contact us directly, e-mail is the easiest way. Please reach to us via: **scala.spoiwo@gmail.com**
