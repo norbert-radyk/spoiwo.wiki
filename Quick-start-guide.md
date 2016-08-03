@@ -25,7 +25,7 @@ object HelloWorld {
 * Once this is done, you need to decide to which format you'd like to convert the model and import the relevant conversions.
 * Once the conversions have been imported successfully your model objects will be enriched with the conversion methods, so you can now execute `saveAsXlsx` method on your sheet.
 
-The complete code example can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/com/norbitltd/spoiwo/examples/gettingstarted/HelloWorld.scala]]
+The complete code example can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/src/main/scala/com/norbitltd/spoiwo/examples/gettingstarted/HelloWorld.scala]]
 
 ### Complex example
 
@@ -67,8 +67,8 @@ import com.norbitltd.spoiwo.natures.xlsx.Model2XlsxConversions._
 gettingStartedSheet.saveAsXlsx("C:\\Reports\\getting_started.xlsx")
 ```
 
-The full example can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/com/norbitltd/spoiwo/examples/gettingstarted/GettingStartedExample.scala]]
+The full example can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/src/main/scala/com/norbitltd/spoiwo/examples/gettingstarted/GettingStartedExample.scala]]
 
 ### More examples
 
-Should you crave for even more examples, I recommend you to go through the [[POI Busy Developers' Guide|http://poi.apache.org/spreadsheet/quick-guide.html]] which we've converted to Spoiwo style **[[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/com/norbitltd/spoiwo/examples/quickguide/SpoiwoExamples.scala]]** (matching Java functions can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/com/norbitltd/spoiwo/examples/quickguide/JavaPoiExamples.java]])
+Should you crave for even more examples, I recommend you to go through the [[POI Busy Developers' Guide|http://poi.apache.org/spreadsheet/quick-guide.html]] which we've converted to Spoiwo style **[[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/src/main/scala/com/norbitltd/spoiwo/examples/quickguide/SpoiwoExamples.scala]]** (matching Java functions can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/src/main/scala/com/norbitltd/spoiwo/examples/quickguide/JavaPoiExamples.java]])
