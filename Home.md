@@ -2,10 +2,6 @@ Welcome to **Scala POI Wrapping Objects** wiki - the open source wrapper for spr
 
 This documentation is intended for Spoiwo users and developers to give both an overview and in-depth information of the offered functionality and what problems Spoiwo is intended to solve.
 
-### Download
-
-Spoiwo is available in [[The Central Repository|https://search.maven.org/#search%7Cga%7C1%7Cspoiwo]]. The current latest production version is: **spoiwo/1.1.1**
-
 ### Quick links
 
 * [[About Spoiwo|Spoiwo]] - Introduces the reasons behind creating Spoiwo and presents overview of the core functionality
