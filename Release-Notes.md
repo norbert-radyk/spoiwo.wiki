@@ -1,3 +1,9 @@
+# 1.3.1
+
+* Added cross-compilation to scala/2.13.0-M3
+* Fixed failing reflection-based unit test for Scala 2.11
+* Reformatted codebase using scalafmt
+
 # 1.3.0
 
 * Upgrade to support Apache POI 3.17
