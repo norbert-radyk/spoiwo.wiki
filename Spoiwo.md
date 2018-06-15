@@ -1,6 +1,6 @@
 ### Overview
 
-Spoiwo is an open-source library for functional-style spreadsheet generation in Scala. It was started as a wrapper over Apache POI and while the XLSX generation is still at its core, the library has been rectified to support number of other spreadsheet representations (including CSV and HTML).
+Spoiwo is an open-source library for functional-style spreadsheet generation in Scala. It was started as a wrapper over Apache POI and while the XLSX generation is still at its core, the library has been rectified to also export to CSV.
 
 The library tries to address the issues Scala developers face when using spreadsheet libraries for Java and which represent a highly non-functional way in which the spreadsheets need to be generated (mutable state, enforced indexes, execution order dependency). To address these issues SPOIWO introduces its own spreadsheet model with the number of wrapping classes and caches enabling an efficient report generation. 
 
@@ -30,15 +30,8 @@ In Spoiwo we handle this problem behind the scenes, when user tries to create a 
 
 However Spoiwo it's more than just a wrapper over Apache POI. Our goal is to be a one-stop-shop for all spreadsheet operations required by Scala users and to do that we realize we need to support a number of different conversions. 
 
-At the moment Apache POI supports XLSX and CSV spreadsheet generation and HTML is planned to be added to the set very soon. In the future we plan to extend the library with additional spreadsheet formats (i.e. Open Office format) and with ability to create a model from the existing data.
-
-We imagine a world where after defining a single defined model you can:
-* Generate Excel and Open Office documents for the required users
-* Generate a CSV file requied by some old EOD process (written in COBOL :)
-* Generate an HTML email content with the summary available on the 1st sheet of your workbook.
-
-Sounds promising, doesn't it?
+At the moment Apache POI supports XLSX and CSV spreadsheet generation. In the future we might extend the library with additional spreadsheet formats (i.e. Open Office format) and with ability to create a model from the existing data.
 
 ### Summary 
 
-In this short overview I believe, we've managed to show why Spoiwo should be considered an alternative to using a plain Apache POI by Scala users. Immutability and avoiding the boilerplate code are at the core of Spoiwo design and we genuinely believe they will lead to a better and more rewarding code. Therefore please don't hesitate and [[get started with Spoiwo|https://github.com/norbert-radyk/spoiwo/wiki/Quick-start-guide]] now.
+In this short overview hopefully we've managed to show why Spoiwo should be considered an alternative to using a plain Apache POI by Scala users. Immutability and avoiding the boilerplate code are at the core of Spoiwo design and we genuinely believe they will lead to a better and more rewarding coding experience. Therefore please don't hesitate and [[get started with Spoiwo|https://github.com/norbert-radyk/spoiwo/wiki/Quick-start-guide]] now.
