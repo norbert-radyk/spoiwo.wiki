@@ -1,3 +1,7 @@
+# 1.3.2 
+
+* Fix for HyperLinkUrl support (https://github.com/norbert-radyk/spoiwo/issues/34)
+
 # 1.3.1
 
 * Added cross-compilation to scala/2.13.0-M3
