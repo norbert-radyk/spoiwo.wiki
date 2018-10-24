@@ -1,3 +1,11 @@
+# 1.4.1
+
+* Fix for loading spreadsheets with breaking calculation formulas.
+
+# 1.4.0 
+
+* Changes to allow loading of the existing spreadsheets to allow for modifications.
+
 # 1.3.2 
 
 * Fix for HyperLinkUrl support (https://github.com/norbert-radyk/spoiwo/issues/34)
