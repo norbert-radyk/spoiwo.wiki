@@ -1,3 +1,12 @@
+# 1.6.0 
+
+* Added basic image support allowing to specify the cell range where the image is displayed (https://github.com/norbert-radyk/spoiwo/pull/50). Thank you @vasiliybondarenko!
+
+# 1.5.0
+
+* Changes to the project structure to become multi-module project. 
+* Added grids extension (spoiwo-grids project) to allowing advanced positioning of the multiple smaller tables in the single sheet (https://github.com/norbert-radyk/spoiwo/pull/46). Thank you @tg44! 
+
 # 1.4.1
 
 * Fix for loading spreadsheets with breaking calculation formulas.
