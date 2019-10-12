@@ -1,3 +1,7 @@
+# 1.6.1 
+
+* Enhanced CellStyle with the configurable reading order (https://github.com/norbert-radyk/spoiwo/pull/53). Thank you [@SaeidDadkhah](https://github.com/SaeidDadkhah)!
+
 # 1.6.0 
 
 * Added basic image support allowing to specify the cell range where the image is displayed (https://github.com/norbert-radyk/spoiwo/pull/50). Thank you @vasiliybondarenko!
