@@ -1,3 +1,9 @@
+# 1.7.0
+
+* Removed support for joda-time, in favour of `java.time`
+* Upgraded to `poi/4.1.2`
+* Reformatted codebase using `scalafmt`
+
 # 1.6.1 
 
 * Enhanced CellStyle with the configurable reading order (https://github.com/norbert-radyk/spoiwo/pull/53). Thank you [@SaeidDadkhah](https://github.com/SaeidDadkhah)!
