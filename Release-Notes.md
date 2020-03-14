@@ -1,4 +1,6 @@
-# 1.7.0
+# 1.7.0 
+
+_Release date: 2020/03/14_
 
 * Removed support for joda-time, in favour of `java.time`
 * Upgraded to `poi/4.1.2`
