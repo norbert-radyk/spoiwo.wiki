@@ -1,3 +1,9 @@
+# 1.8.0
+
+_Release date: 2020/05/25_
+
+* Added support for sheet locking properties (example: https://github.com/norbert-radyk/spoiwo/blob/master/examples/src/main/scala/com/norbitltd/spoiwo/examples/features/LockingExample.scala)
+
 # 1.7.0 
 
 _Release date: 2020/03/14_
