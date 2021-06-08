@@ -3,7 +3,9 @@
 _Release date: 2021/06/08_
 
 * Added support for Scala 3
-* Migrated library from `com.norbitltd.spoiwo` package to `spoiwo`. *Warning:* This is not a backwards compatible change and would require manual dependencies migration.
+* Migrated library from `com.norbitltd.spoiwo` package to `spoiwo`. 
+
+**Warning:** This release contains non backwards compatible package change and would require manual migration from `com.norbitltd.spoiwo` to `spoiwo` in the client applications.
 
 # 1.8.0
 
