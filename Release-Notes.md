@@ -1,6 +1,6 @@
 # 2.0.0
 
-_Release date: 2021/06/08_
+_Release date: 2021/08/01_
 
 * Added support for Scala 3
 * Migrated library from `com.norbitltd.spoiwo` package to `spoiwo`. 
