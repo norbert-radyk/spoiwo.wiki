@@ -67,8 +67,8 @@ import com.norbitltd.spoiwo.natures.xlsx.Model2XlsxConversions._
 gettingStartedSheet.saveAsXlsx("C:\\Reports\\getting_started.xlsx")
 ```
 
-The full example can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/src/main/scala/com/norbitltd/spoiwo/examples/gettingstarted/GettingStartedExample.scala]]
+The full example can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/src/main/scala/spoiwo/examples/gettingstarted/GettingStartedExample.scala]]
 
 ### More examples
 
-Should you crave for even more examples, I recommend you to go through the [[POI Busy Developers' Guide|http://poi.apache.org/spreadsheet/quick-guide.html]] which we've converted to Spoiwo style **[[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/src/main/scala/com/norbitltd/spoiwo/examples/quickguide/SpoiwoExamples.scala]]** (matching Java functions can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/src/main/scala/com/norbitltd/spoiwo/examples/quickguide/JavaPoiExamples.java]])
+Should you crave for even more examples, I recommend you to go through the [[POI Busy Developers' Guide|http://poi.apache.org/spreadsheet/quick-guide.html]] which we've converted to Spoiwo style **[[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/src/main/scala/spoiwo/examples/quickguide/SpoiwoExamples.scala]]** (matching Java functions can be found [[here|https://github.com/norbert-radyk/spoiwo/blob/master/examples/src/main/scala/spoiwo/examples/quickguide/JavaPoiExamples.java]])
