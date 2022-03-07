@@ -1,3 +1,11 @@
+# 2.2.1 (2.2.0 is broken - do not use)
+
+_Release date: 2022/03/08_
+
+* Upgrade to the latest libraries
+* Optimisations of the grids row merge
+* Removal of scala-xml dependency
+
 # 2.0.0
 
 _Release date: 2021/08/01_
