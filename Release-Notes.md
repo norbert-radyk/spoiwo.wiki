@@ -1,6 +1,8 @@
-# 2.2.1 (2.2.0 is broken - do not use)
+# 2.2.1
 
 _Release date: 2022/03/08_
+
+*Note:* release 2.2.0 is broken - do not use 
 
 * Upgrade to the latest libraries
 * Optimisations of the grids row merge
