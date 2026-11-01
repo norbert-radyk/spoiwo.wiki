@@ -1,3 +1,5 @@
+Release notes for 3.0.0 and later are published on [GitHub Releases](https://github.com/norbert-radyk/spoiwo/releases). Older releases are listed below.
+
 # 2.2.1
 
 _Release date: 2022/03/08_
