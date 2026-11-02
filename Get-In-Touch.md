@@ -4,4 +4,4 @@ If you spot a bug, then please raise an issue in the main GitHub project [here](
 
 ### Stack Overflow
 
-If you have a question about Spoiwo or need support, then Stack Overflow is the easiest way: http://stackoverflow.com/questions/tagged/spoiwo. Please make sure you add the **spoiwo** tag, as we actively monitor all the questions with this tag.
+Questions about using Spoiwo can be asked on Stack Overflow with the **spoiwo** tag: https://stackoverflow.com/questions/tagged/spoiwo. Spoiwo is maintained on a best-effort basis (dependency updates and bug fixes, no active feature development), so answers there come mostly from the community.
